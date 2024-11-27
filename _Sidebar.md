@@ -2,6 +2,8 @@
 
 ## 개인 개발 원칙
 
-## 데일리 스크럼
+[📜 깃 컨벤션](https://github.com/CreatorDodo/Dev_Portfolio/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-## 개발 일지
+## 개인 개발 일지
+
+11/26
