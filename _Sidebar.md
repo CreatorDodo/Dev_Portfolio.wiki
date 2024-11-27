@@ -6,4 +6,4 @@
 
 ## 개인 개발 일지
 
-11/26
+[📆 11/2](https://github.com/CreatorDodo/Dev_Portfolio/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
