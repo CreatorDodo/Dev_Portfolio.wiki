@@ -1,3 +1,5 @@
+
+***
 # My Portfolio
 
 ## 개인 개발 원칙
@@ -6,5 +8,12 @@
 
 ## 개인 개발 일지
 
-[📆 11/8](https://github.com/CreatorDodo/Dev_Portfolio/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
-[📆 11/8](https://github.com/CreatorDodo/Dev_Portfolio/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
+[📆 11/8](https://github.com/CreatorDodo/Dev_Portfolio/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)<br>
+[📆 11/11](https://github.com/CreatorDodo/Dev_Portfolio/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)<br>
+[📆 11/12](https://github.com/CreatorDodo/Dev_Portfolio/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)<br>
+[📆 11/13](https://github.com/CreatorDodo/Dev_Portfolio/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)<br>
+[📆 11/20](https://github.com/CreatorDodo/Dev_Portfolio/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)<br>
+[📆 11/22](https://github.com/CreatorDodo/Dev_Portfolio/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)<br>
+[📆 11/25](https://github.com/CreatorDodo/Dev_Portfolio/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)<br>
+[📆 12/16](https://github.com/CreatorDodo/Dev_Portfolio/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)<br>
+[📆 12/17](https://github.com/CreatorDodo/Dev_Portfolio/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)<br>
